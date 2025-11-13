@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#4682B4">
+    <title>Eco-Warriors - Water Conservation Game</title>
+    <link rel="stylesheet" href="styles/game.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Menu Screen -->
+        <div id="menu-screen" class="screen active">
+            <div class="menu-container">
+                <div class="game-logo">
+                    <div class="logo-icon">💧</div>
+                    <h1>Eco-Warriors</h1>
+                    <div class="logo-decoration">🌍 ✨ 🌊</div>
+                </div>
+                <p class="subtitle">Protect Our Water, Preserve Our Future</p>
+                
+                <div class="menu-buttons">
+                    <button id="start-btn" class="btn-primary">
+                        <span class="btn-icon">▶</span>
+                        <span>Start Game</span>
+                    </button>
+                    <button id="settings-btn" class="btn-secondary">
+                        <span class="btn-icon">⚙</span>
+                        <span>Settings</span>
+                    </button>
+                    <button id="about-btn" class="btn-secondary">
+                        <span class="btn-icon">ℹ</span>
+                        <span>About</span>
+                    </button>
+                </div>
+                
+                <div class="high-score-display">
+                    <div class="trophy-icon">🏆</div>
+                    <div>
+                        <div class="label">High Score</div>
+                        <div class="value" id="menu-high-score">0</div>
+                    </div>
+                </div>
+                
+                <div class="menu-footer">
+                    <p>🌱 Every drop counts 🌱</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="game-screen" class="screen">
+            <div id="hud">
+                <div class="hud-item">Score: <span id="score">0</span></div>
+                <div class="hud-item">Level: <span id="level">1</span></div>
+                <button id="pause-btn" class="btn-small">⏸</button>
+            </div>
+            <canvas id="game-canvas"></canvas>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="gameover-screen" class="screen">
+            <h2>Game Over</h2>
+            <div class="final-score">Score: <span id="final-score">0</span></div>
+            <div class="high-score">High Score: <span id="gameover-high-score">0</span></div>
+            <div class="proverb" id="proverb-text"></div>
+            <button id="restart-btn" class="btn-primary">Play Again</button>
+            <button id="menu-btn" class="btn-secondary">Main Menu</button>
+        </div>
+    </div>
+
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>
